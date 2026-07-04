@@ -2,6 +2,13 @@
 
 
 
+lokalt without restrictions:  file:///G:/Clones_github/CanonnED3D-Map/CanonnED3D-Map-master/CanonnED3D-Map-master/Source/index.html?factions=Canonn%2CCanonn+Deep+Space+Research
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a362bf6f-1ae5-4a00-b02e-1520ae263a75" />
+
+
 https://barionleg.github.io/CanonnED3D-Map/?factions=Canonn%2CCanonn+Deep+Space+Research
 
 
+<img width="740" height="392" alt="image" src="https://github.com/user-attachments/assets/4db3fb73-3ded-44fa-83ae-c5dd503ad781" />
