@@ -1,6 +1,6 @@
 [Welcome to the CanonnED3D-Map wiki!](https://github.com/barionleg/CanonnED3D-Map/wiki/Home)
 
-About S:10; F:9; All Sites Map; followed "refreshWithCamPos();" from: https://github.com/aibolem/ED3D-Galaxy-Map/wiki
+About S:10; F:9; All Sites Map; followed "[refreshWithCamPos();](https://www.google.com/search?q=.js+refreshWithCamPos%28%29%3B&sca_esv=03a684c78eac8658&biw=1240&bih=559&sxsrf=APpeQnsUQubajKbvxpqwY-hDZ05KjCujuw%3A1783197941602&ei=9XBJarOxJKX5kdUPw93XqQc&ved=0ahUKEwjz__3-8bmVAxWlfKQEHcPuNXUQ4dUDCBA&uact=5&oq=.js+refreshWithCamPos%28%29%3B&gs_lp=Egxnd3Mtd2l6LXNlcnAiGC5qcyByZWZyZXNoV2l0aENhbVBvcygpOzIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigAUizFlCmBVjiCnABeACQAQCYAUygAXyqAQEyuAEDyAEA-AEB-AECmAIDoAKYAcICCRAAGAcYHhiwA8ICCBAAGIAEGLADwgIFEAAYgASYAwCIBgGQBgqSBwEzoAfwC7IHATK4B40BwgcHMC4xLjEuMcgHEYAIAQ&sclient=gws-wiz-serp)" from: https://github.com/aibolem/ED3D-Galaxy-Map/wiki
 
 lokalt without restrictions:  file:///G:/Clones_github/CanonnED3D-Map/CanonnED3D-Map-master/CanonnED3D-Map-master/Source/index.html?factions=Canonn%2CCanonn+Deep+Space+Research
 
