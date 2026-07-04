@@ -1,6 +1,6 @@
 [Welcome to the CanonnED3D-Map wiki!](https://github.com/barionleg/CanonnED3D-Map/wiki/Home)
 
-
+About S:10; F:9; All Sites Map; followed "refreshWithCamPos();" from: https://github.com/aibolem/ED3D-Galaxy-Map/wiki
 
 lokalt without restrictions:  file:///G:/Clones_github/CanonnED3D-Map/CanonnED3D-Map-master/CanonnED3D-Map-master/Source/index.html?factions=Canonn%2CCanonn+Deep+Space+Research
 
