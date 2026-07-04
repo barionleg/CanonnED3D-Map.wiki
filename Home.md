@@ -6,6 +6,10 @@ lokalt without restrictions:  file:///G:/Clones_github/CanonnED3D-Map/CanonnED3D
 
 <img width="918" height="395" alt="image" src="https://github.com/user-attachments/assets/d1fe4e0a-2add-4fcf-a287-b45c76909823" />
 
+https://map.canonn.tech/index.html?factions=Canonn%2CCanonn+Deep+Space+Research
+
+<img width="916" height="373" alt="image" src="https://github.com/user-attachments/assets/3e66b6c9-1851-4267-80bf-ed75d6a5f6b9" />
+
 
 <!--<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/a362bf6f-1ae5-4a00-b02e-1520ae263a75" />-->
 
