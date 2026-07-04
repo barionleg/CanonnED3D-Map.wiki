@@ -4,8 +4,10 @@ About S:10; F:9; All Sites Map; followed "refreshWithCamPos();" from: https://gi
 
 lokalt without restrictions:  file:///G:/Clones_github/CanonnED3D-Map/CanonnED3D-Map-master/CanonnED3D-Map-master/Source/index.html?factions=Canonn%2CCanonn+Deep+Space+Research
 
+<img width="918" height="395" alt="image" src="https://github.com/user-attachments/assets/d1fe4e0a-2add-4fcf-a287-b45c76909823" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a362bf6f-1ae5-4a00-b02e-1520ae263a75" />
+
+<!--<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/a362bf6f-1ae5-4a00-b02e-1520ae263a75" />-->
 
 
 https://barionleg.github.io/CanonnED3D-Map/?factions=Canonn%2CCanonn+Deep+Space+Research
