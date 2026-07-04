@@ -8,7 +8,7 @@ lokalt without restrictions:  file:///G:/Clones_github/CanonnED3D-Map/CanonnED3D
 
 https://map.canonn.tech/index.html?factions=Canonn%2CCanonn+Deep+Space+Research
 
-<img width="916" height="373" alt="image" src="https://github.com/user-attachments/assets/3e66b6c9-1851-4267-80bf-ed75d6a5f6b9" />
+<img width="916" height="435" alt="image" src="https://github.com/user-attachments/assets/5c68a4b9-e4e4-4c79-ad22-ea667fefb46b" />
 
 
 <!--<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/a362bf6f-1ae5-4a00-b02e-1520ae263a75" />-->
